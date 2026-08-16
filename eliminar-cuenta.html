@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Domus · Eliminar tu cuenta</title>
+  <meta name="description" content="Cómo eliminar tu cuenta de Domus y qué pasa con tus datos.">
+  <style>
+    :root {
+      --primary: #F94500;
+      --ink: #23003F;
+      --muted: #6B6480;
+      --border: #E6E1EE;
+      --bg: #FFFFFF;
+      --surface: #FAF8FC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 20px 64px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--bg);
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 1.75rem; margin: 0 0 8px; }
+    h2 { font-size: 1.1rem; margin: 36px 0 10px; }
+    p, li { color: #3A2F4D; }
+    .lede { color: var(--muted); margin-top: 0; }
+    ol.pasos { padding-left: 20px; }
+    ol.pasos li { margin-bottom: 8px; }
+    .caja {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 20px 0;
+    }
+    .caja h2 { margin-top: 0; }
+    table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+    th, td {
+      text-align: left;
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      font-size: 0.95rem;
+    }
+    th { color: var(--muted); font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    a { color: var(--primary); }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #F4F1F8; --muted: #A79FB8; --border: #372B4A; --bg: #171022; --surface: #211735; }
+      p, li { color: #DCD5E8; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Eliminar tu cuenta de Domus</h1>
+  <p class="lede">Domus · gestión de condominios</p>
+
+  <p>
+    Podés eliminar tu cuenta vos mismo desde la app, sin pedírselo a nadie. La
+    eliminación es permanente: no hay forma de recuperar la cuenta después.
+  </p>
+
+  <h2>Desde la app</h2>
+  <ol class="pasos">
+    <li>Abrí Domus e iniciá sesión.</li>
+    <li>Entrá a la pestaña <strong>Perfil</strong>.</li>
+    <li>Bajá hasta <strong>Sesión</strong> y tocá <strong>Eliminar mi cuenta</strong>.</li>
+    <li>Leé lo que va a pasar en tu caso, escribí <strong>ELIMINAR</strong> y confirmá.</li>
+  </ol>
+  <p>
+    Si tu solicitud de ingreso todavía está esperando aprobación, el botón
+    también está en la pantalla <em>Esperando validación</em>.
+  </p>
+
+  <div class="caja">
+    <h2>Si no podés entrar a la app</h2>
+    <p>
+      Escribinos a <a href="mailto:info.abbastudio@gmail.com">info.abbastudio@gmail.com</a>
+      desde el correo con el que te registraste, con el asunto
+      <strong>“Eliminar mi cuenta”</strong>. Procesamos el pedido dentro de los
+      30 días y te confirmamos por el mismo correo.
+    </p>
+  </div>
+
+  <h2>Qué se elimina y qué se conserva</h2>
+  <table>
+    <thead>
+      <tr><th>Dato</th><th>Qué pasa</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Correo y contraseña</td>
+        <td>Se eliminan. No vas a poder volver a iniciar sesión.</td>
+      </tr>
+      <tr>
+        <td>Nombre y teléfono</td>
+        <td>Se eliminan de tu perfil.</td>
+      </tr>
+      <tr>
+        <td>Notificaciones push</td>
+        <td>Se eliminan los registros de todos tus dispositivos.</td>
+      </tr>
+      <tr>
+        <td>Tu asignación a la unidad</td>
+        <td>Se cierra. El apartamento queda disponible para el próximo ocupante.</td>
+      </tr>
+      <tr>
+        <td>Pagos reportados, cargos y gastos</td>
+        <td>
+          Se conservan en la contabilidad del condominio, ya sin tu nombre
+          (aparecen como “Usuario eliminado”). Son el respaldo del dinero que
+          entró y salió del edificio: borrarlos descuadraría las cuentas del
+          resto de los vecinos.
+        </td>
+      </tr>
+      <tr>
+        <td>Votos en votaciones</td>
+        <td>
+          Se conservan contados pero anónimos. Borrarlos cambiaría el resultado
+          de votaciones ya cerradas.
+        </td>
+      </tr>
+      <tr>
+        <td>Comprobantes de pago que subiste</td>
+        <td>Se conservan como respaldo de los pagos que la junta aprobó.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Si sos el presidente del condominio</h2>
+  <p>
+    El presidente es la autoridad del condominio, así que su salida no puede
+    dejarlo sin nadie a cargo:
+  </p>
+  <ul>
+    <li>
+      <strong>Si hay otros miembros:</strong> al eliminar tu cuenta la
+      presidencia pasa automáticamente al vicepresidente y, si no hay, al
+      administrador con más antigüedad. La app te dice a quién antes de
+      confirmar. Si no designaste a ninguno de los dos, primero tenés que
+      hacerlo desde <em>Información del condominio</em>.
+    </li>
+    <li>
+      <strong>Si sos el único miembro:</strong> al eliminar tu cuenta se elimina
+      también el condominio completo, con sus unidades, cargos, pagos, gastos,
+      anuncios y votaciones.
+    </li>
+  </ul>
+
+  <footer>
+    Domus · Habitax — <a href="mailto:info.abbastudio@gmail.com">info.abbastudio@gmail.com</a>
+  </footer>
+</main>
+</body>
+</html>
